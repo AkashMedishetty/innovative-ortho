@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-accent: var(--color-accent);
+  --color-border: var(--color-border);
+  --color-card-bg: var(--color-card-bg);
+  --color-card-shadow: var(--color-card-shadow);
+  --color-overlay: var(--color-overlay);
+}
+
+:root {
+  --color-bg-primary: #FAFAF9;
+  --color-bg-secondary: #F5F5F4;
+  --color-text-primary: #1C1917;
+  --color-text-secondary: #57534E;
+  --color-accent: #7C6F64;
+  --color-border: #E7E5E4;
+  --color-card-bg: #FFFFFF;
+  --color-card-shadow: rgba(28, 25, 23, 0.08);
+  --color-overlay: rgba(28, 25, 23, 0.6);
+}
+
+[data-theme="dark"] {
+  --color-bg-primary: #0C0A09;
+  --color-bg-secondary: #1C1917;
+  --color-text-primary: #FAFAF9;
+  --color-text-secondary: #A8A29E;
+  --color-accent: #D6CFC7;
+  --color-border: #292524;
+  --color-card-bg: #1C1917;
+  --color-card-shadow: rgba(0, 0, 0, 0.3);
+  --color-overlay: rgba(0, 0, 0, 0.7);
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
